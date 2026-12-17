@@ -14,19 +14,19 @@ export default function FinestrePVC() {
   const faqItems = [
     {
       question: 'Quanto durano le finestre in PVC?',
-      answer: 'Le finestre in PVC di qualità hanno una vita utile di 40-50 anni. Sono resistenti alle intemperie, non si deformano e mantengono le loro prestazioni nel tempo senza necessitare di manutenzione straordinaria.',
+      answer: 'La durata dipende da esposizione, posa e cura delle parti mobili. Chiedi quali controlli fare su guarnizioni e ferramenta e conserva le istruzioni relative al modello scelto.',
     },
     {
       question: 'Le finestre in PVC sono sicure?',
-      answer: 'Sì, le nostre finestre in PVC sono dotate di sistemi di chiusura multipunto, cardini antieffrazione e possono essere montate con vetri stratificati di sicurezza per una protezione massima.',
+      answer: 'Verifica quali chiusure, vetri e maniglie sono inclusi nella configurazione offerta per ogni apertura. Per un requisito specifico chiedi la documentazione della finestra completa.',
     },
     {
       question: 'Quanto costa una finestra in PVC?',
-      answer: 'Il costo dipende dalle dimensioni e dalle caratteristiche, ma in media una finestra in PVC di qualità con doppio vetro oscilla tra i 300€ e i 600€, posa inclusa. Richiedi un preventivo gratuito per un prezzo preciso.',
+      answer: 'Per confrontare il costo indica larghezza, altezza, numero di ante e finitura. Separa il prezzo della finestra da posa, rimozione, trasporto e ripristini.',
     },
     {
       question: 'Il PVC si deteriora con il sole?',
-      answer: 'I profili in PVC moderni sono trattati con formulazioni specifiche anti-UV che impediscono l\'ingiallimento e la degradazione. I nostri infissi mantengono il colore e le prestazioni per decenni.',
+      answer: 'Per le facciate più esposte chiedi quali finiture sono adatte, come pulirle e quali condizioni prevede la garanzia sul colore.',
     },
   ];
 
@@ -34,32 +34,32 @@ export default function FinestrePVC() {
     {
       icon: Thermometer,
       title: 'Isolamento termico superiore',
-      description: 'Profili multi-camera che creano barriere termiche, riducendo le dispersioni di calore fino al 70% rispetto ai vecchi infissi.',
+      description: 'Confronta la trasmittanza Uw della finestra completa a parità di dimensioni e apertura.',
     },
     {
       icon: VolumeX,
       title: 'Schermo acustico efficace',
-      description: 'Doppi e tripli vetri con camera d\'aria argon che riducono il rumore esterno fino a 45 dB, per una casa silenziosa.',
+      description: 'Se la stanza affaccia sulla strada, chiedi il dato acustico della configurazione proposta, compresi telaio e vetro.',
     },
     {
       icon: Shield,
-      title: 'Sicurezza certificata',
+      title: 'Dotazioni di sicurezza',
       description: 'Serrature multipunto, cardini antieffrazione e vetri di sicurezza per proteggere la tua famiglia da intrusioni.',
     },
     {
       icon: Sparkles,
-      title: 'Zero manutenzione',
-      description: 'Non necessitano di verniciatura né trattamenti. Basta una semplice pulizia con acqua e sapone per mantenerle come nuove.',
+      title: 'Manutenzione ordinaria',
+      description: 'Segui le istruzioni del produttore per la pulizia del profilo e il controllo periodico delle parti mobili.',
     },
     {
       icon: Euro,
-      title: 'Risparmio garantito',
-      description: 'Riduzione dei consumi di riscaldamento e raffrescamento fino al 30%, con un ritorno dell\'investimento in pochi anni.',
+      title: 'Costi da confrontare',
+      description: 'Richiedi due offerte per gli stessi vani e confronta il totale delle voci incluse.',
     },
     {
       icon: CheckCircle,
-      title: 'Eco-sostenibili',
-      description: 'PVC riciclabile al 100% e produzione a basso impatto ambientale, per una scelta responsabile verso il pianeta.',
+      title: 'Rimozione dei vecchi infissi',
+      description: 'Chiedi se trasporto e smaltimento dei vecchi telai sono inclusi nella voce di posa.',
     },
   ];
 
@@ -67,7 +67,7 @@ export default function FinestrePVC() {
     <div className="min-h-screen bg-white">
       <SEO
         title="Finestre in PVC | Infissi ad Alta Efficienza | Renova Solution"
-        description="Finestre e infissi in PVC ad alta efficienza in FVG e Veneto. Isolamento termico e acustico superiore, zero manutenzione, detrazione 50%."
+        description="Finestre in PVC in Friuli Venezia Giulia e Veneto. Confronta aperture, vetri, posa e costi per vano e richiedi un sopralluogo a Renova Solution."
         keywords="finestre pvc, infissi pvc, finestre pvc friuli, infissi pvc veneto, finestre pvc prezzi, serramenti pvc, finestre isolamento termico"
         canonical="https://www.renovasolution.it/infissi/finestre-pvc"
         ogImage="/images/confronto-finestre.jpg"
@@ -102,7 +102,7 @@ export default function FinestrePVC() {
             Finestre in PVC: Comfort, Risparmio e Sicurezza per la Tua Casa
           </h1>
           <p className="text-white/80 text-lg max-w-xl mb-6">
-            Scopri perché le finestre in PVC sono la scelta intelligente per chi cerca isolamento termico, silenziosità e zero manutenzione a un prezzo competitivo.
+            Scegli la configurazione stanza per stanza. Indica quali finestre affacciano sulla strada, dove manca spazio per le ante e quali finiture vuoi conservare.
           </p>
           <div className="flex gap-4">
             <Link 
@@ -127,22 +127,22 @@ export default function FinestrePVC() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-4xl font-bold mb-6">
-                Perché le finestre in PVC sono la scelta più intelligente?
+                Come confrontare due preventivi per finestre in PVC
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Il PVC è il materiale più utilizzato in Europa per la realizzazione di infissi, e non è un caso. Offre un rapporto qualità-prezzo imbattibile, prestazioni eccellenti in termini di isolamento e una durata nel tempo che supera i 40 anni, tutto senza richiedere manutenzione.
+                Prendi la stessa apertura, per esempio una finestra della cucina da 120 × 140 cm a due ante. Chiedi a entrambi i fornitori di indicare vetro, colore interno ed esterno, tipo di apertura e prestazione della finestra completa.
               </p>
               <p className="text-gray-600 leading-relaxed mb-6">
-                I nostri profili in PVC multi-camera creano una barriera termica efficace che mantiene il calore dentro in inverno e fuori in estate. Il risultato? Una casa più confortevole e bollette drasticamente ridotte.
+                In un esempio, la prima offerta indica 650 euro per la finestra, 140 per la posa e 60 per il ritiro. La seconda indica 810 euro compresa la posa, ma esclude il ritiro. Se il ritiro costa altri 60 euro, il secondo totale arriva a 870 euro. Verifica che le due offerte trattino allo stesso modo anche IVA e ripristini.
               </p>
               <div className="grid grid-cols-2 gap-4 mb-6">
                 <div className="bg-orange-50 p-4 rounded-lg text-center">
-                  <div className="text-3xl font-bold text-orange-500">40+</div>
-                  <div className="text-sm text-gray-600">Anni di durata</div>
+                  <div className="text-3xl font-bold text-orange-500">850 €</div>
+                  <div className="text-sm text-gray-600">Esempio A con ritiro</div>
                 </div>
                 <div className="bg-orange-50 p-4 rounded-lg text-center">
-                  <div className="text-3xl font-bold text-orange-500">70%</div>
-                  <div className="text-sm text-gray-600">Meno dispersioni</div>
+                  <div className="text-3xl font-bold text-orange-500">870 €</div>
+                  <div className="text-sm text-gray-600">Esempio B con ritiro</div>
                 </div>
               </div>
               <Link 
@@ -208,17 +208,17 @@ export default function FinestrePVC() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="text-white">
               <h2 className="text-3xl font-bold mb-4">
-                Detrazione fiscale del 50% sulle finestre in PVC
+                Cosa portare al sopralluogo per i nuovi infissi
               </h2>
               <p className="text-white/80 leading-relaxed mb-6">
-                La sostituzione delle finestre rientra nelle detrazioni fiscali per il risparmio energetico. La detrazione del 50% (per abitazione principale) viene recuperata in 10 rate annuali nella dichiarazione dei redditi.
+                Prepara un elenco delle aperture e indica per ciascuna il problema principale. Le misure indicative aiutano a impostare il preventivo. Il rilievo definitivo spetta al tecnico.
               </p>
               <ul className="space-y-3 mb-6">
                 {[
-                  'Detrazione del 50% sulle spese (abitazione principale)',
-                  'Limite massimo di 96.000€ per unità immobiliare',
-                  'Recupero in 10 rate annuali tramite 730 o Redditi PF',
-                  'Gestione completa pratica ENEA inclusa',
+                  'Una foto interna del vano con maniglia e davanzale',
+                  'Una foto del cassonetto e delle guide esistenti',
+                  'Larghezza e altezza indicative con unità di misura',
+                  'Elenco delle finiture da conservare e dei ripristini richiesti',
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2">
                     <CheckCircle className="w-5 h-5 text-green-400" />
@@ -230,13 +230,13 @@ export default function FinestrePVC() {
                 to="/contatti"
                 className="inline-block bg-white text-blue-900 px-6 py-3 rounded-full font-medium hover:bg-gray-100 transition-colors"
               >
-                Scopri come risparmiare
+                Richiedi un sopralluogo
               </Link>
             </div>
             <div className="relative">
               <img 
                 src="/images/detrazioni-fiscali.jpg" 
-                alt="Detrazioni fiscali" 
+                alt=""
                 className="rounded-2xl shadow-xl"
               />
             </div>
