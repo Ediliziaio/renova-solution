@@ -12,6 +12,10 @@ import { Home, Paintbrush, Zap, Droplets, CheckCircle, TrendingDown, Thermometer
 export default function Ristrutturazioni() {
   const faqItems = [
     {
+      question: 'Come confronto due preventivi per ristrutturare lo stesso appartamento?',
+      answer: 'Parti da una stanza e confronta le singole lavorazioni. Per il bagno, verifica se entrambe le offerte includono demolizione, trasporto delle macerie, preparazione dei supporti, impianti, posa e sanitari. Se una proposta indica 25 m² di rivestimento e l’altra solo una cifra complessiva, chiedi quanti metri e quale finitura sono compresi. Per il sopralluogo prepara la pianta, due foto per ambiente e una lista di ciò che vuoi conservare.',
+    },
+    {
       question: 'Quanto costa ristrutturare casa al metro quadro?',
       answer: 'Il costo di una ristrutturazione completa varia dai 800€ ai 1.500€ al metro quadro, a seconda dell\'entità dei lavori e delle finiture scelte. Per un appartamento di 100 mq, il budget indicativo è compreso tra 80.000€ e 150.000€. Renova Solution fornisce un preventivo dettagliato e trasparente dopo il sopralluogo gratuito, senza sorprese o costi nascosti durante i lavori.',
     },
